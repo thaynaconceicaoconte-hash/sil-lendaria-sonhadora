@@ -1,0 +1,48 @@
+/* ===================================
+   SIL — LENDÁRIA SONHADORA
+   Interações do blog
+=================================== */
+
+// Navegação suave
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+
+    link.addEventListener("click", function(event) {
+
+        const destino = this.getAttribute("href");
+
+        if (destino === "#") return;
+
+        const elemento = document.querySelector(destino);
+
+        if (elemento) {
+
+            event.preventDefault();
+
+            elemento.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+
+        }
+
+    });
+
+});
+
+// Pequena mensagem no console
+console.log("🌷 Bem-vindo ao Jardim dos Sonhos!");
+
+// Atualização automática do ano no rodapé
+const footer = document.querySelector(".footer");
+
+if (footer) {
+
+    const ano = new Date().getFullYear();
+
+    const texto = document.createElement("p");
+
+    texto.textContent = "© " + ano + " • Blog de fã";
+
+    footer.appendChild(texto);
+
+}
