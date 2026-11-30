@@ -1,0 +1,545 @@
+/* =========================================
+   SIL — LENDÁRIA SONHADORA
+   Jardim digital • Scrapbook • Blogger
+========================================= */
+
+:root {
+    --rosa: #F4DCE8;
+    --rosa-escuro: #E8BFCF;
+    --creme: #FFF8E9;
+    --lavanda: #DCD3F3;
+    --verde: #DCE8D3;
+    --marrom: #765D68;
+    --rosa-texto: #A16D89;
+    --borda: #D9B9C7;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--marrom);
+
+    background:
+        linear-gradient(
+            135deg,
+            #eadbed,
+            #f6e8dc,
+            #dfe9dd
+        );
+
+    background-attachment: fixed;
+    line-height: 1.7;
+}
+
+/* FUNDO DECORATIVO */
+
+.background-decor {
+    text-align: center;
+    color: #B58AA7;
+    font-size: 20px;
+    margin-bottom: 15px;
+    letter-spacing: 8px;
+}
+
+/* CONTAINER */
+
+.blog-container {
+    max-width: 1250px;
+    margin: auto;
+    background: var(--creme);
+    padding: 18px;
+    border: 2px solid #ffffff;
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(120, 90, 110, 0.15);
+}
+
+/* CABEÇALHO */
+
+.header {
+    text-align: center;
+    padding: 40px 20px 25px;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #ffffff,
+            var(--rosa)
+        );
+
+    border: 2px dashed var(--borda);
+    border-radius: 15px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.header-decoration {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.mini-title {
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--rosa-texto);
+}
+
+.header h1 {
+    font-size: clamp(28px, 5vw, 55px);
+    font-weight: normal;
+    color: #A16D89;
+    margin: 10px 0;
+    text-shadow: 2px 2px #ffffff;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #896F7C;
+}
+
+/* MENU */
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--marrom);
+
+    background: #FFFBF8;
+    border: 1px solid var(--borda);
+
+    padding: 8px 16px;
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: var(--lavanda);
+    transform: translateY(-3px);
+}
+
+/* LAYOUT */
+
+.content-layout {
+    display: grid;
+
+    grid-template-columns:
+        220px
+        minmax(0, 1fr)
+        220px;
+
+    gap: 22px;
+    margin-top: 25px;
+    align-items: start;
+}
+
+/* BARRAS LATERAIS */
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* WIDGETS */
+
+.widget {
+    background:
+        linear-gradient(
+            180deg,
+            #fffdf8,
+            #fff1f5
+        );
+
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 18px;
+
+    box-shadow:
+        0 4px 10px rgba(160, 110, 140, 0.08);
+}
+
+.widget h2 {
+    font-size: 18px;
+    font-weight: normal;
+    text-align: center;
+    color: var(--rosa-texto);
+
+    border-bottom: 1px dashed var(--borda);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.widget p {
+    font-size: 14px;
+}
+
+.widget ul {
+    padding-left: 20px;
+}
+
+.widget li {
+    margin-bottom: 8px;
+}
+
+.widget a {
+    color: #986E91;
+    text-decoration: none;
+}
+
+.widget a:hover {
+    text-decoration: underline;
+    color: #BD719B;
+}
+
+/* POSTS */
+
+.main-content {
+    min-width: 0;
+}
+
+.post {
+    background: #FFFEFA;
+    border: 1px solid var(--borda);
+    border-radius: 13px;
+
+    padding: 25px;
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 5px 15px rgba(160, 110, 140, 0.08);
+}
+
+.post h2 {
+    color: #A16D89;
+    font-size: 28px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.post-date {
+    color: #B58A9D;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.post p {
+    font-size: 16px;
+}
+
+.post-footer {
+    text-align: center;
+    color: #B58A9D;
+    border-top: 1px dashed var(--borda);
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+/* DECORAÇÕES */
+
+.post-image {
+    text-align: center;
+    font-size: 45px;
+
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            120deg,
+            var(--rosa),
+            var(--lavanda),
+            var(--verde)
+        );
+
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.decorative {
+    text-align: center;
+    font-size: 30px;
+    padding: 15px;
+}
+
+.quote {
+    background: var(--lavanda);
+    border-radius: 10px;
+
+    text-align: center;
+    font-style: italic;
+
+    padding: 20px;
+    margin: 20px 0;
+}
+
+/* VIDEOS */
+
+.video-box {
+    background: var(--lavanda);
+
+    border: 2px dashed #B9A9D8;
+    border-radius: 12px;
+
+    min-height: 200px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.video-icon {
+    font-size: 60px;
+}
+
+.video-box small {
+    font-size: 12px;
+}
+
+/* BOTÕES */
+
+.button {
+    display: inline-block;
+
+    background: var(--rosa);
+    color: var(--marrom);
+
+    border: 1px solid var(--borda);
+    border-radius: 25px;
+
+    text-decoration: none;
+    padding: 10px 18px;
+
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: var(--lavanda);
+    transform: translateY(-2px);
+}
+
+/* PERFIL */
+
+.avatar {
+    width: 120px;
+    height: 120px;
+
+    background: var(--rosa);
+
+    border-radius: 50%;
+    border: 3px solid white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: auto;
+
+    font-size: 55px;
+}
+
+/* CARTINHAS */
+
+.letter {
+    background: var(--verde);
+
+    border: 1px dashed #A6B99C;
+    border-radius: 12px;
+
+    padding: 25px;
+
+    text-align: center;
+    font-style: italic;
+}
+
+.letter span {
+    display: block;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.small-note {
+    font-size: 12px;
+    font-style: italic;
+    color: #9A8190;
+}
+
+/* SCRAPBOOK */
+
+.scrapbook {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.scrapbook span {
+    background: white;
+    border: 1px dashed var(--borda);
+    border-radius: 10px;
+
+    text-align: center;
+    padding: 15px;
+
+    font-size: 30px;
+
+    transform: rotate(-2deg);
+    transition: 0.3s;
+}
+
+.scrapbook span:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.scrapbook span:hover {
+    transform: rotate(0deg) scale(1.08);
+}
+
+/* RODAPÉ */
+
+.footer {
+    text-align: center;
+
+    border-top: 2px dashed var(--borda);
+
+    padding: 25px;
+    margin-top: 30px;
+
+    color: #A16D89;
+    font-size: 14px;
+}
+
+/* ANIMAÇÕES SUAVES */
+
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.header-decoration {
+    animation: floating 4s ease-in-out infinite;
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+
+    .content-layout {
+        grid-template-columns: 180px 1fr;
+    }
+
+    .main-content {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .left-sidebar {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .right-sidebar {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .blog-container {
+        padding: 10px;
+        border-radius: 12px;
+    }
+
+    .header {
+        padding: 25px 12px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .content-layout {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .post {
+        padding: 18px;
+    }
+
+    .post h2 {
+        font-size: 23px;
+    }
+
+    .menu {
+        gap: 7px;
+    }
+
+    .menu a {
+        padding: 7px 12px;
+        font-size: 13px;
+    }
+
+    .scrapbook {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
